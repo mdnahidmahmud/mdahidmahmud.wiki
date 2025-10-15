@@ -1,0 +1,52 @@
+# Md. Nahid Mahmud - Portfolio
+
+## Personal Information
+- **Full Name:** Md. Nahid Mahmud
+- **Born:** Gazipur, Bangladesh
+- **Ancestral Home:** Barishal District
+- **Father:** Md. Tauhid Mahmud Rajo
+- **Mother:** Farida Akter
+- **Current Residence:** Joydebpur, Gazipur 1703, Bangladesh
+- **Student:** Department of Agriculture, IUBAT, Dhaka 1230, Bangladesh
+- **Email:** 22309124@iubat.edu
+- **Cell:** 01700882725
+
+## Academic & Research Interests
+- Post-Harvest Technology
+- Food Processing Innovations
+- Nano-Fertilizers for Precision Agriculture
+- Soil Contamination & Sustainable Agriculture
+- Soil Water and Environment
+- Agronomy
+- Horticulture
+- Plant Nutrition
+
+
+## Career & Activities
+- Active member of **IAAS – International Association of Agriculture and Related Sciences**, IAAS Bangladesh IUBAT  
+- Served as **Editor-In-Charge** for bi-monthly magazine publication (January 2025 – December 2026)  
+- Focus on improving **food security, sustainable farming, and environmental conservation** in Bangladesh  
+- Aims to contribute to **agricultural development** through scientific innovation and research-based policy suggestions
+
+## Publications
+1. Mahmud MN, Tasnim F, et al. Leveraging modern technologies in agriculture: Recent progress and prospects in Bangladesh. Plant Trends. 2025; 3(2): 13-32.
+2. Mahmud, M. N., Muniza, N. T., & Ahmed, A. (2025). Low-Cost Biochar: A Sustainable Approach to Improve Soil Fertility and Crop Yield for Small-Scale Farmers. *American Journal of Environmental Economics*, *4*(1), 67–72. [DOI Link](https://doi.org/10.54536/ajee.v4i1.4613)
+3. Asif Ahmed, Md. Nahid Mahmud, Nuzhat Tabassum Muniza. Post-harvest technology and food processing innovations: Prospects and challenges in Bangladesh. Int J Chem Stud 2025;13(1):93-103. [DOI Link](https://doi.org/10.22271/chemi.2025.v13.i1b.12506)
+4. Md. Nahid Mahmud and Ahmed Ali Omar. Daily life waste materials: Transforming kitchen leftovers into sustainable organic fertilizers for enhanced plant growth. Int J Sci Res Archive, 2025, 14(02), 879-888. [DOI Link](https://doi.org/10.30574/ijsra.2025.14.2.0410)
+5. Md. Nahid Mahmud, Nuzhat Tabassum Muniza, Rafiya Raidah (2025). Nano Fertilizer: A Revolution in Precision Agriculture and Crop Productivity. Big Data in Agriculture, 7(2): 62-72.
+
+## Academic & Social Profiles
+- [Google Scholar](https://scholar.google.com/citations?user=7tAW58kAAAAJ&hl=en)
+- [ResearchGate](https://www.researchgate.net/profile/Mdnahid-Mahmud)
+- [LinkedIn](https://www.linkedin.com/in/mdnahidmahmud)
+- [ORCID](https://orcid.org/0009-0002-4495-0588)
+- [SciProfiles](https://sciprofiles.com/profile/mdnahidmahmud)
+- [Loop Frontiers](https://loop.frontiersin.org/people/2931123/network)
+- [Scribd](https://www.scribd.com/user/741111698/Md-Nahid-Mahmud)
+- [SlideShare](https://www.slideshare.net/nm519061/account_settings_menu?current_tab=content)
+- [Scholar9](https://scholar9.com/profile)
+- [Web of Science](https://www.webofscience.com/wos/author/record/MBG-9228-2025)
+- [Quora](https://bn.quora.com/profile/Md-Nahid-Mahmud)
+- [Medium](https://medium.com/@mdnahidmahmud)
+- [Academia](https://iubat.academia.edu/MdNahidMahmud)
+- [Facebook](https://www.facebook.com/nahidmahmudn)
