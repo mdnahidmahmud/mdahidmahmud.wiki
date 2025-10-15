@@ -7,7 +7,6 @@
 - **Father:** Md. Tauhid Mahmud Rajo
 - **Mother:** Farida Akter
 - **Current Residence:** Joydebpur, Gazipur 1703, Bangladesh
-- **Student:** Department of Agriculture, IUBAT, Dhaka 1230, Bangladesh
 - **Email:** 22309124@iubat.edu, nahidmahmudiubat@gmail.com
 - **Cell:** 01700882725
 
@@ -18,6 +17,11 @@
 <p align="center">
   <strong>Md. Nahid Mahmud</strong>
 </p>
+
+## Academic Background
+- **School:** Salna Nasir Uddin Memorial High School and College, Salna 1703, Gazipur (Science Group)
+- **College:** Barishal Islamia College, Barishal Sadar, Amanatganj, Barishal (Science Group)
+- **University:** College of Agricultural Sciences, IUBAT- International University of Business Agriculture and Technology, Uttara Dhaka 1230, Bangladesh
 
 
 ## Academic & Research Interests
