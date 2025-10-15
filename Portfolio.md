@@ -2,13 +2,13 @@
 
 ## Personal Information
 - **Full Name:** Md. Nahid Mahmud
-- **Born:** Gazipur, Bangladesh
-- **Ancestral Home:** Barishal District
+- **Born:** Gazipur 1703, Bangladesh
+- **Ancestral Home:** Durgapur, Naimitro, Barishal Sadar
 - **Father:** Md. Tauhid Mahmud Rajo
 - **Mother:** Farida Akter
 - **Current Residence:** Joydebpur, Gazipur 1703, Bangladesh
 - **Student:** Department of Agriculture, IUBAT, Dhaka 1230, Bangladesh
-- **Email:** 22309124@iubat.edu
+- **Email:** 22309124@iubat.edu, nahidmahmudiubat@gmail.com
 - **Cell:** 01700882725
 
 <p align="center">
