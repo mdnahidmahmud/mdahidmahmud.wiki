@@ -11,6 +11,10 @@
 - **Email:** 22309124@iubat.edu
 - **Cell:** 01700882725
 
+
+![Md. Nahid Mahmud](https://raw.githubusercontent.com/mdnahidmahmud/Md.-Nahid-Mahmud/11c9a3d11382b9ead312a3b327604ffec956845e/Md.%20Nahid%20Mahmud%20image.jpg)
+
+
 ## Academic & Research Interests
 - Post-Harvest Technology
 - Food Processing Innovations
