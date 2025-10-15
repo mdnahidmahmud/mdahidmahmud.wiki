@@ -12,7 +12,9 @@
 - **Cell:** 01700882725
 
 
-![Md. Nahid Mahmud](https://raw.githubusercontent.com/mdnahidmahmud/Md.-Nahid-Mahmud/11c9a3d11382b9ead312a3b327604ffec956845e/Md.%20Nahid%20Mahmud%20image.jpg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mdnahidmahmud/Md.-Nahid-Mahmud/11c9a3d11382b9ead312a3b327604ffec956845e/Md.%20Nahid%20Mahmud%20image.jpg" width="200" alt="Md. Nahid Mahmud">
+</p>
 
 
 ## Academic & Research Interests
