@@ -63,3 +63,4 @@
 - [Medium](https://medium.com/@mdnahidmahmud)
 - [Academia](https://iubat.academia.edu/MdNahidMahmud)
 - [Facebook](https://www.facebook.com/nahidmahmudn)
+- [ScholarGps](https://scholargps.com/scholars/78327696174383/md-nahid-mahmud)
