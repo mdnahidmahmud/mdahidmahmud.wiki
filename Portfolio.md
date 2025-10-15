@@ -49,4 +49,4 @@
 - [Quora](https://bn.quora.com/profile/Md-Nahid-Mahmud)
 - [Medium](https://medium.com/@mdnahidmahmud)
 - [Academia](https://iubat.academia.edu/MdNahidMahmud)
-- [Facebook](https://www.facebook.com/nahidmahmudn)https://bigdatainagriculture.com/bda-02-2025-62-72/
+- [Facebook](https://www.facebook.com/nahidmahmudn)
