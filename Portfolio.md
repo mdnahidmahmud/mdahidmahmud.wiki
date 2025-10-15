@@ -1,4 +1,4 @@
-# Md. Nahid Mahmud - Portfolio
+# Md. Nahid Mahmud 
 
 ## Personal Information
 - **Full Name:** Md. Nahid Mahmud
@@ -62,4 +62,4 @@
 - [Quora](https://bn.quora.com/profile/Md-Nahid-Mahmud)
 - [Medium](https://medium.com/@mdnahidmahmud)
 - [Academia](https://iubat.academia.edu/MdNahidMahmud)
-- [Facebook](https://www.facebook.com/nahidmahmudn) 
+- [Facebook](https://www.facebook.com/nahidmahmudn)
