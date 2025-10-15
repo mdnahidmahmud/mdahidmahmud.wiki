@@ -21,7 +21,7 @@
 ## Academic Background
 - **School:** Salna Nasir Uddin Memorial High School and College, Salna 1703, Gazipur (Science Group)
 - **College:** Barishal Islamia College, Barishal Sadar, Amanatganj, Barishal (Science Group)
-- **University:** College of Agricultural Sciences, IUBAT- International University of Business Agriculture and Technology, Uttara Dhaka 1230, Bangladesh
+- **University:** College of Agricultural Sciences, IUBAT- International University of Business Agriculture and Technology, Uttara Dhaka 1230, Bangladesh (www.iubat.edu)
 
 
 ## Academic & Research Interests
@@ -62,4 +62,4 @@
 - [Quora](https://bn.quora.com/profile/Md-Nahid-Mahmud)
 - [Medium](https://medium.com/@mdnahidmahmud)
 - [Academia](https://iubat.academia.edu/MdNahidMahmud)
-- [Facebook](https://www.facebook.com/nahidmahmudn)
+- [Facebook](https://www.facebook.com/nahidmahmudn) 
