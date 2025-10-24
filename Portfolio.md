@@ -47,6 +47,11 @@
 3. Asif Ahmed, Md. Nahid Mahmud, Nuzhat Tabassum Muniza. Post-harvest technology and food processing innovations: Prospects and challenges in Bangladesh. Int J Chem Stud 2025;13(1):93-103. [DOI Link](https://doi.org/10.22271/chemi.2025.v13.i1b.12506)
 4. Md. Nahid Mahmud and Ahmed Ali Omar. Daily life waste materials: Transforming kitchen leftovers into sustainable organic fertilizers for enhanced plant growth. Int J Sci Res Archive, 2025, 14(02), 879-888. [DOI Link](https://doi.org/10.30574/ijsra.2025.14.2.0410)
 5. Md. Nahid Mahmud, Nuzhat Tabassum Muniza, Rafiya Raidah (2025). Nano Fertilizer: A Revolution in Precision Agriculture and Crop Productivity. Big Data in Agriculture, 7(2): 62-72.https://bigdatainagriculture.com/bda-02-2025-62-72/
+6. > *Mahmud, Md. Nahid*, Asif Ahmed, Shaila Sharmin, M. Rehan Dastagir, Muhammad Khizar Hayat,  
+> Gazi Faria Jahan Mim, Abdullah Al Kafi, and Tasnim Tahara.  
+> (2025). A review on seasonal variation and index-based heavy metal pollution in DEPZ agricultural soils.  
+> *Next Research*, 2(4), 100953.  
+> [https://doi.org/10.1016/j.nexres.2025.100953](https://doi.org/10.1016/j.nexres.2025.100953)
 
 ## Academic & Social Profiles
 - [Google Scholar](https://scholar.google.com/citations?user=7tAW58kAAAAJ&hl=en)
